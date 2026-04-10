@@ -1,0 +1,260 @@
+/cm/local/apps/slurm/var/spool/job5109773/slurm_script: line 10: cd: home/agu985/chep898: No such file or directory
+Installing package into ‘/home/agu985/R/x86_64-pc-linux-gnu-library/4.4’
+(as ‘lib’ is unspecified)
+trying URL 'https://muug.ca/mirror/cran/src/contrib/tidyverse_2.0.0.tar.gz'
+Content type 'application/octet-stream' length 704618 bytes (688 KB)
+==================================================
+downloaded 688 KB
+
+* installing *source* package ‘tidyverse’ ...
+** package ‘tidyverse’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (tidyverse)
+
+The downloaded source packages are in
+	‘/local/agu985/5109773/RtmpVR152B/downloaded_packages’
+Installing package into ‘/home/agu985/R/x86_64-pc-linux-gnu-library/4.4’
+(as ‘lib’ is unspecified)
+also installing the dependencies ‘snakecase’, ‘operator.tools’, ‘patchwork’, ‘janitor’, ‘formula.tools’, ‘infer’
+
+trying URL 'https://muug.ca/mirror/cran/src/contrib/snakecase_0.11.1.tar.gz'
+Content type 'application/octet-stream' length 457817 bytes (447 KB)
+==================================================
+downloaded 447 KB
+
+trying URL 'https://muug.ca/mirror/cran/src/contrib/operator.tools_1.6.3.1.tar.gz'
+Content type 'application/octet-stream' length 15035 bytes (14 KB)
+==================================================
+downloaded 14 KB
+
+trying URL 'https://muug.ca/mirror/cran/src/contrib/patchwork_1.3.2.tar.gz'
+Content type 'application/octet-stream' length 3322521 bytes (3.2 MB)
+==================================================
+downloaded 3.2 MB
+
+trying URL 'https://muug.ca/mirror/cran/src/contrib/janitor_2.2.1.tar.gz'
+Content type 'application/octet-stream' length 232988 bytes (227 KB)
+==================================================
+downloaded 227 KB
+
+trying URL 'https://muug.ca/mirror/cran/src/contrib/formula.tools_1.7.1.tar.gz'
+Content type 'application/octet-stream' length 19464 bytes (19 KB)
+==================================================
+downloaded 19 KB
+
+trying URL 'https://muug.ca/mirror/cran/src/contrib/infer_1.1.0.tar.gz'
+Content type 'application/octet-stream' length 2723396 bytes (2.6 MB)
+==================================================
+downloaded 2.6 MB
+
+trying URL 'https://muug.ca/mirror/cran/src/contrib/moderndive_0.7.0.tar.gz'
+Content type 'application/octet-stream' length 3920849 bytes (3.7 MB)
+==================================================
+downloaded 3.7 MB
+
+* installing *source* package ‘snakecase’ ...
+** package ‘snakecase’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (snakecase)
+* installing *source* package ‘operator.tools’ ...
+** package ‘operator.tools’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (operator.tools)
+* installing *source* package ‘patchwork’ ...
+** package ‘patchwork’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (patchwork)
+* installing *source* package ‘janitor’ ...
+** package ‘janitor’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (janitor)
+* installing *source* package ‘formula.tools’ ...
+** package ‘formula.tools’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (formula.tools)
+* installing *source* package ‘infer’ ...
+** package ‘infer’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (infer)
+* installing *source* package ‘moderndive’ ...
+** package ‘moderndive’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (moderndive)
+
+The downloaded source packages are in
+	‘/local/agu985/5109773/RtmpVR152B/downloaded_packages’
+Installing package into ‘/home/agu985/R/x86_64-pc-linux-gnu-library/4.4’
+(as ‘lib’ is unspecified)
+trying URL 'https://muug.ca/mirror/cran/src/contrib/ggplot2_4.0.2.tar.gz'
+Content type 'application/octet-stream' length 6358661 bytes (6.1 MB)
+==================================================
+downloaded 6.1 MB
+
+* installing *source* package ‘ggplot2’ ...
+** package ‘ggplot2’ successfully unpacked and MD5 sums checked
+** using staged installation
+** R
+** data
+*** moving datasets to lazyload DB
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (ggplot2)
+
+The downloaded source packages are in
+	‘/local/agu985/5109773/RtmpVR152B/downloaded_packages’
+── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
+✔ dplyr     1.2.0     ✔ readr     2.2.0
+✔ forcats   1.0.1     ✔ stringr   1.6.0
+✔ ggplot2   4.0.2     ✔ tibble    3.3.1
+✔ lubridate 1.9.5     ✔ tidyr     1.3.2
+✔ purrr     1.2.1     
+── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──
+✖ dplyr::filter() masks stats::filter()
+✖ dplyr::lag()    masks stats::lag()
+ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
+Rows: 22597892 Columns: 25
+── Column specification ────────────────────────────────────────────────────────
+Delimiter: ","
+chr   (4): wear_location, activity, trimmed_activity, gender
+dbl  (16): x_axis, y_axis, z_axis, participant_id, VO2, VO2kg, VCO2, VE, BF,...
+lgl   (4): V.O2, VO2.kg, V.CO2, V.E
+dttm  (1): record_time
+
+ℹ Use `spec()` to retrieve the full column specification for this data.
+ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.
+Warning messages:
+1: In model.matrix.default(mt, mf, contrasts) :
+  the response appeared on the right-hand side and was dropped
+2: In model.matrix.default(mt, mf, contrasts) :
+  problem with term 1 in model.matrix: no columns are assigned
+# A tibble: 6 × 7
+  term      estimate std_error statistic p_value lower_ci upper_ci
+  <chr>        <dbl>     <dbl>     <dbl>   <dbl>    <dbl>    <dbl>
+1 intercept  127.        0.029    4396.        0  127.     127.   
+2 x_axis       0.04      0         212.        0    0.04     0.04 
+3 y_axis       0.025     0         104.        0    0.024    0.025
+4 z_axis       0.02      0          77.0       0    0.02     0.021
+5 height      -0.693     0       -3323.        0   -0.693   -0.692
+6 weight       0.292     0        1906.        0    0.292    0.292
+# A tibble: 1 × 9
+  r_squared adj_r_squared   mse  rmse sigma statistic p_value    df     nobs
+      <dbl>         <dbl> <dbl> <dbl> <dbl>     <dbl>   <dbl> <dbl>    <dbl>
+1     0.346         0.346  53.1  7.29  7.29  2389216.       0     5 22597892
+Warning messages:
+1: In model.matrix.default(object, data = list(age = c(30, 30, 30,  :
+  the response appeared on the right-hand side and was dropped
+2: In model.matrix.default(object, data = list(age = c(30, 30, 30,  :
+  problem with term 1 in model.matrix: no columns are assigned
+Warning messages:
+1: In model.matrix.default(object, data = list(age = c(30, 30, 30,  :
+  the response appeared on the right-hand side and was dropped
+2: In model.matrix.default(object, data = list(age = c(30, 30, 30,  :
+  problem with term 1 in model.matrix: no columns are assigned
+# A tibble: 22,597,892 × 9
+      ID   age x_axis y_axis z_axis height weight age_hat residual
+   <int> <dbl>  <dbl>  <dbl>  <dbl>  <dbl>  <dbl>   <dbl>    <dbl>
+ 1     1    30  2.61  -0.681   9.48    164     68    33.2    -3.19
+ 2     2    30  0      4.61   -9.22    164     68    32.8    -2.84
+ 3     3    30  0.02   0.76  -10.4     164     68    32.7    -2.72
+ 4     4    30  2.61  -0.68    9.45    164     68    33.2    -3.19
+ 5     5    30 -0.002  4.59   -9.21    164     68    32.8    -2.84
+ 6     6    30  0.014  0.755 -10.3     164     68    32.7    -2.72
+ 7     7    30  2.57  -0.661   9.25    164     68    33.2    -3.19
+ 8     8    30  0.002  4.47   -9.07    164     68    32.8    -2.84
+ 9     9    30  0.01   0.751 -10.1     164     68    32.7    -2.72
+10    10    30  2.58  -0.651   9.23    164     68    33.2    -3.19
+# ℹ 22,597,882 more rows

@@ -1,9 +1,9 @@
 #!/bin/bash
 
 #SBATCH --time=01:00:00             		# How much time your program needs
-#SBATCH --job-name="Linear Reg"     		# A name for the job. Helps with error handling
-#SBATCH --mem=10GB                  		# Amount of memory to use
-#SBATCH --output=output_linearReg.out   	# A name for the output file
+#SBATCH --job-name="Descriptives"     		# A name for the job. Helps with error handling
+#SBATCH --mem=20GB                  		# Amount of memory to use
+#SBATCH --output=output_descriptives.out   	# A name for the output file
 #SBATCH --mail-user=richard.adejumola@usask.ca	# Email me when the results are done
 
 
@@ -11,7 +11,7 @@ cd home/agu985/chep898             		# Edit to where the code and data live
 
 module load StdEnv/2023 r/4.4.0 
 
-srun Rscript linearReg.R
+srun Rscript descriptives.R
 
 
 

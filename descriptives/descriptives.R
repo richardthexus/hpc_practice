@@ -2,15 +2,14 @@
 
 install.packages("tidyverse", repos="https://muug.ca/mirror/cran/")
 install.packages("ggplot2", repos="https://muug.ca/mirror/cran/")
-install.packages("lmtest", repos="https://muug.ca/mirror/cran/")
+
 library(tidyverse)
 library(ggplot2)
-library(lmtest)
+
 
 mydata <- read_csv("./accel_data.csv")
 
 print(glimpse(mydata))
-
 print(summarize(mydata))
 
 print(mean(mydata$z_axis))
@@ -32,10 +31,6 @@ plot(height_boxplot)
 weight_boxplot <- ggplot(mydata, aes(weight)) + 
   geom_boxplot() + 
   coord_flip()  
-plot(height_boxplot)
-
-model <- lm(age ~ weight + height + x_axis + y_axis + z_axis, data = mydata)
-
-summary(model)
+plot(weight_boxplot)
 
 session_info()
